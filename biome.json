@@ -7,7 +7,16 @@
   },
   "files": {
     "ignoreUnknown": true,
-    "includes": ["src/**", "test/**", "bin/**", "scripts/**"]
+    "includes": [
+      "src/**",
+      "test/**",
+      "bin/**",
+      "scripts/**",
+      "apps/**",
+      "packages/**",
+      "contract/**/*.ts",
+      "deployment/**"
+    ]
   },
   "formatter": {
     "enabled": true,

@@ -14,7 +14,14 @@
 
 ## Gates
 
-- Quality: `npm run verify`
+- Quality: `bun run check` runs the CLI and MCP gates.
 - Release: `npm run release-check`
 
-Keep documentation, code comments, contracts, and generated GitHub artifacts in English.
+## Layout
+
+- CLI 1.0 and analysis: `src/`. Keep the wire format and package exports stable.
+- Private MCP composition: `apps/mcp/`. The Git snapshot adapter is in `packages/mirror-git/`. `get_documentation` calls a configured Grounded Docs endpoint and does not index the web itself. The same tool packs a registered commit from that snapshot with Repomix.
+- Shared MCP contract and fixture: update `patrol/contract/contextpatrol/` and sync the copies.
+- Service setup, mirror access and deploy: see [operations](docs/operations.md) before operating the service.
+
+Keep code comments and error messages in English.

@@ -1,5 +1,5 @@
 import path from "node:path";
-import type { EffectiveQuery, Graph } from "./contracts.js";
+import type { Budget, Graph } from "./contracts.js";
 import { compareText } from "./json.js";
 import type { Facts } from "./language.js";
 import type { Diagnostics, SourceFile } from "./source.js";
@@ -7,10 +7,12 @@ import type { Diagnostics, SourceFile } from "./source.js";
 export interface AnalysisGraph extends Graph {
   evidence: Map<string, string[]>;
 }
+export type GraphQuery = { paths: string[]; budget: Pick<Budget, "maxDepth"> };
+
 export function buildGraph(
   files: SourceFile[],
   facts: Map<string, Facts>,
-  request: EffectiveQuery,
+  request: GraphQuery,
   diagnostics: Diagnostics,
 ): AnalysisGraph {
   const nodes = files.map((file) => file.path);

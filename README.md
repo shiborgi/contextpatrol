@@ -11,7 +11,7 @@ legacy runtime, compatibility command, facet protocol, or persisted state.
 ## CLI
 
 Install the initial release with
-`npm install -g 'git+ssh://git@github.com/shiborgi/contextpatrol.git#<commit-sha>'`.
+`npm install -g 'git+ssh://git@github.com/patrolworks/contextpatrol.git#<commit-sha>'`.
 From a checkout, use `npm ci` and
 `npm run build`, then `node bin/contextpatrol.js` in place of `contextpatrol`.
 
@@ -116,3 +116,9 @@ command publishes or contacts GitHub.
 explicit providers, Pi executor, ModelPatrol transport, verification, bounded
 limits, progress, MemoryPatrol handoffs, and telemetry. It grants no remote
 authority. ContextPatrol never reads or runs this config.
+
+
+## Private MCP service
+
+The service selects code context from registered read-only Git mirrors for the requested commit.
+See [operations](docs/operations.md) and the [shared MCP contract](contract/contextpatrol/README.md).
