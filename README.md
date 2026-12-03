@@ -11,7 +11,7 @@ legacy runtime, compatibility command, facet protocol, or persisted state.
 ## CLI
 
 Install the initial release with
-`npm install -g 'git+ssh://git@github.com/patrolworks/contextpatrol.git#<commit-sha>'`.
+`npm install -g 'git+ssh://git@github.com/shiborgi/contextpatrol.git#<commit-sha>'`.
 From a checkout, use `npm ci` and
 `npm run build`, then `node bin/contextpatrol.js` in place of `contextpatrol`.
 

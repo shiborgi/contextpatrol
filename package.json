@@ -6,11 +6,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/patrolworks/contextpatrol.git"
+    "url": "git+https://github.com/shiborgi/contextpatrol.git"
   },
-  "homepage": "https://github.com/patrolworks/contextpatrol#readme",
+  "homepage": "https://github.com/shiborgi/contextpatrol#readme",
   "bugs": {
-    "url": "https://github.com/patrolworks/contextpatrol/issues"
+    "url": "https://github.com/shiborgi/contextpatrol/issues"
   },
   "engines": {
     "node": ">=22.13"
